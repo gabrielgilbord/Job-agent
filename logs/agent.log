@@ -754,3 +754,4 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-11-30 01:31:11,167 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
 2026-11-30 01:31:11,168 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-11-30 01:31:15,269 INFO job_agent: Fin: 350 encontradas, 50 relevantes, eventos={'new': 0, 'seen': 46, 'modified': 0, 'republished': 4, 'duplicate': 0}, cerradas=0, errores=1
+2026-11-30 01:57:01,547 INFO job_agent: Ejecución programada omitida: ya se buscó a las 01:31 UTC
