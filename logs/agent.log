@@ -1434,3 +1434,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2026-12-04 16:09:50,795 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-04 16:09:53,748 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-04 16:09:53,753 INFO job_agent: Fin: 85 encontradas, 16 relevantes, eventos={'new': 0, 'seen': 10, 'modified': 0, 'republished': 6, 'duplicate': 0}, cerradas=1, errores=2
+2026-12-04 17:18:27,434 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
