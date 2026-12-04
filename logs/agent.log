@@ -1352,3 +1352,85 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-03 20:16:11,031 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-03 20:16:13,793 INFO job_agent: Fin: 349 encontradas, 57 relevantes, eventos={'new': 0, 'seen': 57, 'modified': 0, 'republished': 0, 'duplicate': 0}, cerradas=0, errores=1
 2026-12-03 20:34:35,919 INFO job_agent: Ejecución programada omitida: ya se buscó a las 20:16 UTC
+2026-12-04 16:09:19,071 ERROR job_agent: Fallo en la fuente turijobs
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/http2.py", line 187, in handle_request
+    raise exc
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/http2.py", line 150, in handle_request
+    status, headers = self._receive_response(
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/http2.py", line 294, in _receive_response
+    event = self._receive_stream_event(request, stream_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpcore/_sync/http2.py", line 339, in _receive_stream_event
+    raise RemoteProtocolError(event)
+httpcore.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:True>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/pipeline.py", line 84, in collect
+    got = src.fetch()
+          ^^^^^^^^^^^
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/search/turijobs.py", line 57, in fetch
+    data = self._page(n)
+           ^^^^^^^^^^^^^
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/search/turijobs.py", line 37, in _page
+    r = self.client.get(url)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 1053, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:True>
+2026-12-04 16:09:30,613 INFO job_agent: smartrecruiters → 8 ofertas
+2026-12-04 16:09:36,401 ERROR job_agent: Fallo en la fuente eures
+Traceback (most recent call last):
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/pipeline.py", line 84, in collect
+    got = src.fetch()
+          ^^^^^^^^^^^
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/search/eures.py", line 33, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://europa.eu/eures/api/jv-searchengine/public/jv-search/search
+2026-12-04 16:09:50,780 INFO job_agent: infoempleo → 77 ofertas
+2026-12-04 16:09:50,793 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-04 16:09:50,794 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-04 16:09:50,795 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-04 16:09:53,748 INFO job_agent.notify: Informe enviado por email (vía panel)
+2026-12-04 16:09:53,753 INFO job_agent: Fin: 85 encontradas, 16 relevantes, eventos={'new': 0, 'seen': 10, 'modified': 0, 'republished': 6, 'duplicate': 0}, cerradas=1, errores=2
