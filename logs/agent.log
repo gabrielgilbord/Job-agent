@@ -1984,3 +1984,58 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-08 03:07:19,196 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-08 03:07:23,590 INFO job_agent: Fin: 352 encontradas, 57 relevantes, eventos={'new': 0, 'seen': 49, 'modified': 0, 'republished': 8, 'duplicate': 0}, cerradas=1, errores=1
 2026-12-08 03:33:28,237 INFO job_agent: Ejecución programada omitida: ya se buscó a las 03:07 UTC
+2026-12-08 06:30:26,731 INFO job_agent: turijobs → 67 ofertas
+2026-12-08 06:30:39,479 INFO job_agent: smartrecruiters → 9 ofertas
+2026-12-08 06:32:13,456 ERROR job_agent: Fallo en la fuente eures
+urllib3.exceptions.ResponseError: too many 500 error responses
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 974, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 974, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 886, in urlopen
+    return self.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 964, in urlopen
+    retries = retries.increment(method, url, response=response, _pool=self)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='europa.eu', port=443): Max retries exceeded with url: /eures/api/jv-searchengine/public/jv-search/search (Caused by ResponseError('too many 500 error responses'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/pipeline.py", line 84, in collect
+    got = src.fetch()
+          ^^^^^^^^^^^
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/search/eures.py", line 32, in fetch
+    r = self.session.post(API, json=_body(page), timeout=40)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 712, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 720, in send
+    raise RetryError(e, request=request)
+requests.exceptions.RetryError: HTTPSConnectionPool(host='europa.eu', port=443): Max retries exceeded with url: /eures/api/jv-searchengine/public/jv-search/search (Caused by ResponseError('too many 500 error responses'))
+2026-12-08 06:32:25,482 INFO job_agent: infoempleo → 76 ofertas
+2026-12-08 06:32:25,484 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-08 06:32:25,485 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-08 06:32:25,486 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-08 06:32:28,335 INFO job_agent.notify: Informe enviado por email (vía panel)
+2026-12-08 06:32:28,341 INFO job_agent: Fin: 152 encontradas, 25 relevantes, eventos={'new': 1, 'seen': 24, 'modified': 0, 'republished': 0, 'duplicate': 0}, cerradas=0, errores=1
