@@ -2039,3 +2039,4 @@ requests.exceptions.RetryError: HTTPSConnectionPool(host='europa.eu', port=443):
 2026-12-08 06:32:25,486 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-08 06:32:28,335 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-08 06:32:28,341 INFO job_agent: Fin: 152 encontradas, 25 relevantes, eventos={'new': 1, 'seen': 24, 'modified': 0, 'republished': 0, 'duplicate': 0}, cerradas=0, errores=1
+2026-12-08 06:46:19,319 INFO job_agent: Ejecución programada omitida: ya se buscó a las 06:32 UTC
