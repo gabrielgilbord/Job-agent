@@ -2115,3 +2115,4 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-08 19:39:47,311 INFO job_agent: Fin: 352 encontradas, 57 relevantes, eventos={'new': 0, 'seen': 57, 'modified': 0, 'republished': 0, 'duplicate': 0}, cerradas=0, errores=1
 2026-12-08 20:45:15,810 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
 2026-12-08 21:18:53,864 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
+2026-12-08 21:45:07,615 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
