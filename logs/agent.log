@@ -2272,3 +2272,4 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-09 22:39:00,286 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-09 22:39:00,291 INFO job_agent: Fin: 353 encontradas, 55 relevantes, eventos={'new': 1, 'seen': 54, 'modified': 0, 'republished': 0, 'duplicate': 0}, cerradas=1, errores=1
 2026-12-09 23:39:40,094 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
+2026-12-10 00:00:43,227 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 00:00)
