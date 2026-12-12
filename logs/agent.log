@@ -2529,3 +2529,11 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-12 06:42:41,511 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-12 06:42:41,518 INFO job_agent: Fin: 430 encontradas, 63 relevantes, eventos={'new': 2, 'seen': 54, 'modified': 0, 'republished': 7, 'duplicate': 0}, cerradas=3, errores=0
 2026-12-12 07:06:10,632 INFO job_agent: Ejecución programada omitida: ya se buscó a las 06:42 UTC
+2026-12-12 10:13:52,510 INFO job_agent: turijobs → 68 ofertas
+2026-12-12 10:14:04,362 INFO job_agent: smartrecruiters → 9 ofertas
+2026-12-12 10:14:32,825 INFO job_agent: eures → 267 ofertas
+2026-12-12 10:14:45,218 INFO job_agent: infoempleo → 84 ofertas
+2026-12-12 10:14:45,220 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-12 10:14:45,222 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-12 10:14:45,223 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-12 10:14:49,245 INFO job_agent: Fin: 428 encontradas, 63 relevantes, eventos={'new': 0, 'seen': 61, 'modified': 0, 'republished': 2, 'duplicate': 0}, cerradas=3, errores=0
