@@ -2550,3 +2550,11 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-13 00:27:09,543 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 00:27)
 2026-12-13 01:06:45,105 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 01:06)
 2026-12-13 01:48:32,436 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 01:48)
+2026-12-13 05:20:03,964 INFO job_agent: turijobs → 65 ofertas
+2026-12-13 05:20:15,565 INFO job_agent: smartrecruiters → 9 ofertas
+2026-12-13 05:20:57,940 INFO job_agent: eures → 267 ofertas
+2026-12-13 05:21:10,080 INFO job_agent: infoempleo → 84 ofertas
+2026-12-13 05:21:10,082 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-13 05:21:10,083 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-13 05:21:10,084 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-13 05:21:14,767 INFO job_agent: Fin: 425 encontradas, 63 relevantes, eventos={'new': 0, 'seen': 60, 'modified': 0, 'republished': 3, 'duplicate': 0}, cerradas=2, errores=0
