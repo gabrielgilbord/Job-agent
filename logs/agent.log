@@ -2611,3 +2611,4 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-15 10:57:32,188 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-15 10:57:37,190 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-15 10:57:37,196 INFO job_agent: Fin: 424 encontradas, 62 relevantes, eventos={'new': 1, 'seen': 56, 'modified': 0, 'republished': 4, 'duplicate': 1}, cerradas=2, errores=0
+2026-12-15 11:29:35,179 INFO job_agent: Ejecución programada omitida: ya se buscó a las 10:57 UTC
