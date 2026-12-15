@@ -2600,3 +2600,4 @@ httpx.RemoteProtocolError: <StreamReset stream_id:1, error_code:2, remote_reset:
 2026-12-14 08:59:40,164 INFO job_agent: Ejecución programada omitida: ya se buscó a las 08:41 UTC
 2026-12-15 03:54:11,722 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 03:54)
 2026-12-15 05:32:56,821 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 05:32)
+2026-12-15 06:32:42,404 INFO job_agent: Ejecución programada omitida: aún no son las 08:30 en Canarias (son las 06:32)
