@@ -2745,3 +2745,12 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2026-12-18 22:58:12,651 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-18 22:58:13,763 INFO job_agent: Fin: 158 encontradas, 21 relevantes, eventos={'new': 0, 'seen': 17, 'modified': 0, 'republished': 2, 'duplicate': 2}, cerradas=5, errores=1
 2026-12-18 23:44:03,406 INFO job_agent: Ejecución programada omitida: ya se buscó a las 22:58 UTC
+2026-12-19 13:26:17,698 INFO job_agent: turijobs → 64 ofertas
+2026-12-19 13:26:28,412 INFO job_agent: smartrecruiters → 8 ofertas
+2026-12-19 13:26:59,565 INFO job_agent: eures → 267 ofertas
+2026-12-19 13:27:12,081 INFO job_agent: infoempleo → 84 ofertas
+2026-12-19 13:27:12,083 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-19 13:27:12,084 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-19 13:27:12,085 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-19 13:27:17,760 INFO job_agent.notify: Informe enviado por email (vía panel)
+2026-12-19 13:27:17,766 INFO job_agent: Fin: 423 encontradas, 61 relevantes, eventos={'new': 0, 'seen': 56, 'modified': 0, 'republished': 3, 'duplicate': 2}, cerradas=2, errores=0
