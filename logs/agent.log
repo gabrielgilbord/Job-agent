@@ -2825,3 +2825,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2026-12-21 21:48:05,694 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
 2026-12-21 21:48:05,695 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-21 21:48:09,113 INFO job_agent: Fin: 424 encontradas, 62 relevantes, eventos={'new': 0, 'seen': 58, 'modified': 0, 'republished': 2, 'duplicate': 2}, cerradas=2, errores=0
+2026-12-21 22:06:03,717 INFO job_agent: Ejecución programada omitida: ya se buscó a las 21:48 UTC
