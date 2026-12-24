@@ -2934,3 +2934,4 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://sorr
 2026-12-24 19:38:57,682 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
 2026-12-24 19:38:57,683 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-24 19:39:00,860 INFO job_agent: Fin: 421 encontradas, 61 relevantes, eventos={'new': 0, 'seen': 57, 'modified': 0, 'republished': 2, 'duplicate': 2}, cerradas=2, errores=0
+2026-12-24 19:59:56,846 INFO job_agent: Ejecución programada omitida: ya se buscó a las 19:39 UTC
