@@ -2924,3 +2924,4 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://sorr
 2026-12-24 14:59:14,194 INFO job_agent.notify: Informe enviado por email (vía panel)
 2026-12-24 14:59:14,202 INFO job_agent: Fin: 421 encontradas, 61 relevantes, eventos={'new': 0, 'seen': 56, 'modified': 0, 'republished': 3, 'duplicate': 2}, cerradas=2, errores=0
 2026-12-24 15:51:58,256 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
+2026-12-24 16:25:42,624 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
