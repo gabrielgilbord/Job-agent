@@ -3013,3 +3013,20 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2026-12-26 18:16:58,286 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
 2026-12-26 18:17:02,532 INFO job_agent: Fin: 419 encontradas, 61 relevantes, eventos={'new': 0, 'seen': 57, 'modified': 0, 'republished': 2, 'duplicate': 2}, cerradas=2, errores=0
 2026-12-26 18:53:39,390 INFO job_agent: Ejecución programada omitida: ya se buscó a las 18:17 UTC
+2026-12-26 22:55:21,959 INFO job_agent: turijobs → 61 ofertas
+2026-12-26 22:55:32,307 INFO job_agent: smartrecruiters → 8 ofertas
+2026-12-26 22:55:38,009 ERROR job_agent: Fallo en la fuente eures
+Traceback (most recent call last):
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/pipeline.py", line 84, in collect
+    got = src.fetch()
+          ^^^^^^^^^^^
+  File "/home/runner/work/Job-agent/Job-agent/job_agent/search/eures.py", line 33, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://europa.eu/eures/api/jv-searchengine/public/jv-search/search
+2026-12-26 22:55:49,966 INFO job_agent: infoempleo → 82 ofertas
+2026-12-26 22:55:49,968 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2026-12-26 22:55:49,969 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2026-12-26 22:55:49,969 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2026-12-26 22:55:51,451 INFO job_agent: Fin: 151 encontradas, 21 relevantes, eventos={'new': 0, 'seen': 17, 'modified': 0, 'republished': 2, 'duplicate': 2}, cerradas=2, errores=1
