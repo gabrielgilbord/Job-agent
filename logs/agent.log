@@ -3249,3 +3249,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2027-01-01 16:53:00,892 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
 2027-01-01 17:18:34,470 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
 2027-01-01 17:56:24,306 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
+2027-01-01 20:58:06,663 INFO job_agent: turijobs → 59 ofertas
+2027-01-01 20:58:16,015 INFO job_agent: smartrecruiters → 7 ofertas
+2027-01-01 20:59:06,882 INFO job_agent: eures → 270 ofertas
+2027-01-01 20:59:18,875 INFO job_agent: infoempleo → 78 ofertas
+2027-01-01 20:59:18,877 INFO job_agent: adzuna omitida (faltan ADZUNA_APP_ID / ADZUNA_APP_KEY)
+2027-01-01 20:59:18,878 INFO job_agent: infojobs omitida (faltan INFOJOBS_CLIENT_ID / INFOJOBS_CLIENT_SECRET)
+2027-01-01 20:59:18,879 INFO job_agent: jooble omitida (falta JOOBLE_API_KEY)
+2027-01-01 20:59:21,275 INFO job_agent: Fin: 414 encontradas, 60 relevantes, eventos={'new': 0, 'seen': 56, 'modified': 1, 'republished': 2, 'duplicate': 1}, cerradas=3, errores=0
