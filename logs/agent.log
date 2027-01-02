@@ -3278,3 +3278,4 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://eu
 2027-01-02 14:43:45,155 INFO job_agent: Fin: 413 encontradas, 60 relevantes, eventos={'new': 0, 'seen': 57, 'modified': 0, 'republished': 2, 'duplicate': 1}, cerradas=2, errores=0
 2027-01-02 15:41:25,996 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
 2027-01-02 16:11:55,017 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
+2027-01-02 16:45:25,936 INFO job_agent: Ejecución programada omitida: el informe de hoy ya se envió
